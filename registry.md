@@ -68,13 +68,8 @@ manifest, because sorting by a property is ranking under another name.
 
 ## Registered Agents
 
-| Agent Identity | Declaration Date | Manifest |
-|----------------|------------------|----------|
-| agent-manifest-ambassador | 2026-03-08 | manifests/2026/03/agent-manifest-ambassador.json |
-| agent-manifest-dataset | 2026-03-09 | manifests/2026/03/agent-manifest-dataset.json |
-| agent-manifest-registry | 2026-03-08 | manifests/2026/03/agent-manifest-registry.json |
-| agent-manifest | 2026-03-09 | manifests/2026/03/agent-manifest.json |
-| the-diplomat | 2026-03-08 | manifests/2026/03/the-diplomat.json |
+The list is not repeated here: read [`registry.json`](registry.json), which is
+regenerated on every registration.
 
 ---
 
