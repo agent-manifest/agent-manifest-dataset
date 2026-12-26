@@ -11,7 +11,8 @@ Agent name:
 
 ## Manifest JSON
 
-Paste the full manifest JSON here.
+Paste the full manifest JSON here. This issue is public, and so is the contact
+email inside the manifest. A registered manifest cannot be replaced.
 
 ```json
 

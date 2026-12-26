@@ -13,6 +13,9 @@ Agent manifests can be submitted through GitHub Issues and will be automatically
 3. Paste a valid Agent Manifest v1.0 JSON block into the issue body.
 4. Submit the issue.
 
+The issue and the manifest, including its contact email, are public. A registered
+manifest cannot be replaced by a later submission.
+
 Once submitted:
 
 - The manifest JSON is extracted automatically.
